@@ -1,6 +1,6 @@
 # 🚀 ModelPersonaBench-MPAF(Model Personality Assessment Framework) 
 
-A MBTI-inspired evaluation framework that measures a language model across
+A MBTI-inspired evaluation framework that measures the personality of an AI model-MPAF across
 **4 categories × 12 dimensions**, resolves a **4-letter type code**, and
 maps it to a ranked **career profile** — producing both a JSON and Markdown report.
 
