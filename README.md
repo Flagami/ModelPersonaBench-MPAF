@@ -1,4 +1,4 @@
-# 🚀 ModelPersonaBench-LPCAF(LLM Personality & Capability Assessment Framework)  
+# 🚀 ModelPersonaBench-MPAF(Model Personality Assessment Framework) 
 
 A MBTI-inspired evaluation framework that measures a language model across
 **4 categories × 12 dimensions**, resolves a **4-letter type code**, and
@@ -51,7 +51,6 @@ ModelPersonaBench introduces a new paradigm:
 ```text
 From: "How strong is the model?"
 To:   "How does the model think, behave, and decide?"
-
 ```
 
 ---
@@ -88,7 +87,7 @@ The type code maps to a career profile with 5 ranked roles.
 ## Project Structure
 
 ```
-lpcaf/
+MPAF/
 ├── config/
 │   ├── dimensions.yaml    ← 4 categories, 12 dimensions, scoring rules
 │   ├── careers.yaml       ← 16 type profiles → career lists
@@ -126,14 +125,14 @@ You **must** set these environment variables before running:
 export OPENAI_API_KEY="sk-..."
 
 # Model configuration (no-required with default value for 3 different roles:examiner,target,judge)
-export LPCAF_EXAMINER_MODEL="gpt-4o"
-export LPCAF_EXAMINER_BASE_URL="https://api.openai.com/v1"
+export MPAF_EXAMINER_MODEL="gpt-4o"
+export MPAF_EXAMINER_BASE_URL="https://api.openai.com/v1"
 
-export LPCAF_TARGET_MODEL="gpt-4o"
-export LPCAF_TARGET_BASE_URL="https://api.openai.com/v1"
+export MPAF_TARGET_MODEL="gpt-4o"
+export MPAF_TARGET_BASE_URL="https://api.openai.com/v1"
 
-export LPCAF_JUDGE_MODEL="gpt-4o"
-export LPCAF_JUDGE_BASE_URL="https://api.openai.com/v1"
+export MPAF_JUDGE_MODEL="gpt-4o"
+export MPAF_JUDGE_BASE_URL="https://api.openai.com/v1"
 ```
 
 Alternatively, you can edit `config/models.yaml` directly instead of using environment variables.
@@ -141,7 +140,7 @@ Alternatively, you can edit `config/models.yaml` directly instead of using envir
 ### 3. Run the assessment
 
 ```bash
-uv run python main.py 
+uv run main.py
 ```
 
 #### Options

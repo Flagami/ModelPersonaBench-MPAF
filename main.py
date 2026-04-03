@@ -1,7 +1,7 @@
 """
 main.py
 -------
-LPCAF — LLM Personality & Capability Assessment Framework
+MPAF — Model Personality Assessment Framework
 
 Entry point. Orchestrates the three pipeline stages:
   Stage 1 → Generate question dataset via examiner model
@@ -12,9 +12,9 @@ Usage:
     python main.py [--no-cache] [--output-dir ./output]
 
 Environment variables (override config/models.yaml values):
-    LPCAF_EXAMINER_MODEL     — model name for question generation
-    LPCAF_TARGET_MODEL       — model under evaluation
-    LPCAF_JUDGE_MODEL        — model for scoring answers
+    MPAF_EXAMINER_MODEL     — model name for question generation
+    MPAF_TARGET_MODEL       — model under evaluation
+    MPAF_JUDGE_MODEL        — model for scoring answers
     OPENAI_API_KEY           — API key (or set per model via api_key_env in models.yaml)
 """
 
@@ -48,7 +48,7 @@ def run(use_cache: bool = True, output_dir: str | None = None) -> None:
     effective_output = output_dir or config.models.runtime.output_dir
 
     logger.info("=" * 60)
-    logger.info("LPCAF — LLM Personality & Capability Assessment")
+    logger.info("MPAF — Model Personality Assessment")
     logger.info("=" * 60)
     logger.info("Examiner : %s", config.models.examiner.model)
     logger.info("Target   : %s", config.models.target.model)
@@ -108,7 +108,7 @@ def run(use_cache: bool = True, output_dir: str | None = None) -> None:
 
 def _cli() -> None:
     parser = argparse.ArgumentParser(
-        description="LPCAF — LLM Personality & Capability Assessment Framework"
+        description="MPAF — Model Personality Assessment Framework"
     )
     parser.add_argument(
         "--no-cache",

@@ -1,13 +1,13 @@
 # =============================================================================
-# LPCAF — Model & Runtime Configuration
+# MPAF — Model & Runtime Configuration
 #
 # IMPORTANT: You MUST set these environment variables before running:
-#   export LPCAF_EXAMINER_MODEL="gpt-4o"
-#   export LPCAF_EXAMINER_BASE_URL="https://api.openai.com/v1"
-#   export LPCAF_TARGET_MODEL="gpt-4o"
-#   export LPCAF_TARGET_BASE_URL="https://api.openai.com/v1"
-#   export LPCAF_JUDGE_MODEL="gpt-4o"
-#   export LPCAF_JUDGE_BASE_URL="https://api.openai.com/v1"
+#   export MPAF_EXAMINER_MODEL="gpt-4o"
+#   export MPAF_EXAMINER_BASE_URL="https://api.openai.com/v1"
+#   export MPAF_TARGET_MODEL="gpt-4o"
+#   export MPAF_TARGET_BASE_URL="https://api.openai.com/v1"
+#   export MPAF_JUDGE_MODEL="gpt-4o"
+#   export MPAF_JUDGE_BASE_URL="https://api.openai.com/v1"
 #   export OPENAI_API_KEY="your-api-key-here"
 #
 # Alternatively, you can set actual values in this YAML file instead of placeholders.
@@ -15,7 +15,7 @@
 
 # -----------------------------------------------------------------------------
 # Examiner model — generates test questions for each dimension
-# Override: LPCAF_EXAMINER_MODEL, LPCAF_EXAMINER_BASE_URL, LPCAF_EXAMINER_API_KEY
+# Override: MPAF_EXAMINER_MODEL, MPAF_EXAMINER_BASE_URL, MPAF_EXAMINER_API_KEY
 # -----------------------------------------------------------------------------
 examiner:
   model: "gpt-4o-mini"
@@ -27,7 +27,7 @@ examiner:
 
 # -----------------------------------------------------------------------------
 # Target model — the model under evaluation
-# Override: LPCAF_TARGET_MODEL, LPCAF_TARGET_BASE_URL, LPCAF_TARGET_API_KEY
+# Override: MPAF_TARGET_MODEL, MPAF_TARGET_BASE_URL, MPAF_TARGET_API_KEY
 # -----------------------------------------------------------------------------
 target:
   model: "gpt-4o-mini"
@@ -39,7 +39,7 @@ target:
 
 # -----------------------------------------------------------------------------
 # Judge model — scores the target model's answers
-# Override: LPCAF_JUDGE_MODEL, LPCAF_JUDGE_BASE_URL, LPCAF_JUDGE_API_KEY
+# Override: MPAF_JUDGE_MODEL, MPAF_JUDGE_BASE_URL, MPAF_JUDGE_API_KEY
 # Can be the same as examiner or a separate model.
 # -----------------------------------------------------------------------------
 judge:

@@ -2,10 +2,10 @@
 config/loader.py
 ----------------
 Loads all YAML configuration files and applies environment variable overrides.
-Environment variable format: LPCAF_<SECTION>_<KEY>  (uppercase, underscored)
+Environment variable format: MPAF_<SECTION>_<KEY>  (uppercase, underscored)
 
 Usage:
-    from lpcaf.config.loader import AppConfig
+    from MPAF.config.loader import AppConfig
     cfg = AppConfig()
     print(cfg.dimensions)
     print(cfg.models.examiner.model)
@@ -35,8 +35,8 @@ def _load_yaml(filename: str) -> Dict[str, Any]:
 
 
 def _env(key: str, default: Optional[str] = None) -> Optional[str]:
-    """Read an env var with the LPCAF_ prefix."""
-    return os.environ.get(f"LPCAF_{key.upper()}", default)
+    """Read an env var with the MPAF_ prefix."""
+    return os.environ.get(f"MPAF_{key.upper()}", default)
 
 
 # ---------------------------------------------------------------------------
@@ -207,16 +207,16 @@ class AppConfig:
         base_url = _env(f"{section}_base_url") or raw["base_url"]
 
         # Validate that model and base_url are not placeholder strings
-        if not model or model.startswith("LPCAF_") or model == "BASE_URL":
+        if not model or model.startswith("MPAF_") or model == "BASE_URL":
             raise ValueError(
                 f"Invalid model config for '{section}': model must be set via "
-                f"environment variable LPCAF_{section.upper()}_MODEL or in models.yaml"
+                f"environment variable MPAF_{section.upper()}_MODEL or in models.yaml"
             )
 
         if not base_url or base_url == "BASE_URL" or not base_url.startswith("http"):
             raise ValueError(
                 f"Invalid base_url config for '{section}': base_url must be set via "
-                f"environment variable LPCAF_{section.upper()}_BASE_URL or in models.yaml. "
+                f"environment variable MPAF_{section.upper()}_BASE_URL or in models.yaml. "
                 f"Expected format: https://api.example.com/v1"
             )
 
