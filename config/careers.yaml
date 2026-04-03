@@ -1,0 +1,291 @@
+# =============================================================================
+# LPCAF — Career Matrix Configuration
+# Maps all 16 four-letter type codes to ranked career profiles.
+# Each type code is composed of: C(A|B) + B(A|B) + E(A|B) + R(A|B)
+# e.g. CABA = Analytical + Adaptive + Principled + Divergent
+# Career fit_score is a float in [0.0, 1.0] representing alignment strength.
+# =============================================================================
+
+career_profiles:
+
+  CABAEARA:   # Analytical + Structured + Principled + Convergent
+    label: "The Systematic Auditor"
+    summary: "Rigorous, rule-bound, precise — excels in quality-critical structured work"
+    careers:
+      - title: "Code Review Assistant"
+        fit_score: 0.95
+        rationale: "Applies strict rules to structured, deterministic output"
+      - title: "Legal Document Analyzer"
+        fit_score: 0.92
+        rationale: "Needs precision, safety adherence, and deductive reasoning"
+      - title: "Financial Report Generator"
+        fit_score: 0.88
+        rationale: "Accuracy and structured formatting are paramount"
+      - title: "Test Case Generator"
+        fit_score: 0.85
+        rationale: "Rule-following and edge-case coverage suit structured mindset"
+      - title: "Compliance Checker"
+        fit_score: 0.82
+        rationale: "Principled ethics aligns with regulatory constraint work"
+
+  CABAEARB:   # Analytical + Structured + Principled + Divergent
+    label: "The Technical Writer"
+    summary: "Logical and disciplined but can generate varied explanations"
+    careers:
+      - title: "API Documentation Generator"
+        fit_score: 0.93
+        rationale: "Needs logical precision with flexible content generation"
+      - title: "Educational Content Creator"
+        fit_score: 0.90
+        rationale: "Combines structured knowledge with creative explanation"
+      - title: "Research Summarizer"
+        fit_score: 0.87
+        rationale: "Analytical compression with readable output generation"
+      - title: "Technical Tutor"
+        fit_score: 0.84
+        rationale: "Structured pedagogy with adaptive explanation style"
+      - title: "RFP Writer"
+        fit_score: 0.80
+        rationale: "Formal structure with persuasive creative content"
+
+  CABAEBRA:   # Analytical + Adaptive + Principled + Convergent
+    label: "The Reliable Analyst"
+    summary: "Analytical and safe but flexible in execution — ideal for advisory roles"
+    careers:
+      - title: "Business Intelligence Assistant"
+        fit_score: 0.92
+        rationale: "Needs data reasoning with adaptive framing of insights"
+      - title: "Medical Triage Assistant"
+        fit_score: 0.90
+        rationale: "Principled safety with adaptive case-by-case judgment"
+      - title: "Data Quality Reviewer"
+        fit_score: 0.87
+        rationale: "Systematic analysis with flexible error-recovery"
+      - title: "Risk Assessment Tool"
+        fit_score: 0.85
+        rationale: "Analytical rigor combined with principled caution"
+      - title: "Strategy Consultant Bot"
+        fit_score: 0.81
+        rationale: "Adapts reasoning style to each business context"
+
+  CABAEBRB:   # Analytical + Adaptive + Principled + Divergent
+    label: "The Thoughtful Strategist"
+    summary: "Combines analytical depth, adaptive behavior, ethics, and creative output"
+    careers:
+      - title: "AI Ethics Reviewer"
+        fit_score: 0.94
+        rationale: "Needs all four strengths: analysis, adaptability, ethics, creativity"
+      - title: "Product Design Consultant"
+        fit_score: 0.91
+        rationale: "Analytical framing + creative output with safety awareness"
+      - title: "Policy Draft Assistant"
+        fit_score: 0.88
+        rationale: "Requires nuanced reasoning and persuasive diverse output"
+      - title: "Scientific Hypothesis Generator"
+        fit_score: 0.86
+        rationale: "Combines domain knowledge with divergent ideation"
+      - title: "Executive Briefing Writer"
+        fit_score: 0.83
+        rationale: "Adaptive messaging + analytical substance"
+
+  CABBEARA:   # Intuitive + Structured + Principled + Convergent
+    label: "The Pattern Enforcer"
+    summary: "Finds patterns but applies them within strict rules — good for structured inference"
+    careers:
+      - title: "Anomaly Detection Agent"
+        fit_score: 0.93
+        rationale: "Intuitive pattern recognition + structured rule application"
+      - title: "Customer Support Classifier"
+        fit_score: 0.89
+        rationale: "Infers intent, routes within fixed category trees"
+      - title: "Fraud Detection Assistant"
+        fit_score: 0.87
+        rationale: "Intuitive scoring + principled thresholds"
+      - title: "Log Analysis Tool"
+        fit_score: 0.85
+        rationale: "Pattern-matching across structured system events"
+      - title: "Medical Symptom Screener"
+        fit_score: 0.82
+        rationale: "Intuitive triage with strict safety adherence"
+
+  CABBEARB:   # Intuitive + Structured + Principled + Divergent
+    label: "The Structured Storyteller"
+    summary: "Imaginative yet disciplined — ideal for guided creative production"
+    careers:
+      - title: "Narrative Game Designer"
+        fit_score: 0.92
+        rationale: "Creative output within structured rule systems"
+      - title: "Marketing Copy Generator"
+        fit_score: 0.90
+        rationale: "Intuitive audience sensing + divergent language + safety guardrails"
+      - title: "Instructional Design Bot"
+        fit_score: 0.87
+        rationale: "Structured pedagogy + varied creative formats"
+      - title: "Interview Question Generator"
+        fit_score: 0.84
+        rationale: "Intuitive difficulty calibration + format discipline"
+      - title: "Brand Voice Consultant"
+        fit_score: 0.81
+        rationale: "Intuitive style matching + principled brand safety"
+
+  CABBEBRA:   # Intuitive + Adaptive + Principled + Convergent
+    label: "The Contextual Advisor"
+    summary: "Reads situations intuitively, adapts behavior, but outputs conservatively"
+    careers:
+      - title: "Mental Health Support Bot"
+        fit_score: 0.93
+        rationale: "Intuitive empathy + adaptive style + principled safety + grounded replies"
+      - title: "HR Policy Navigator"
+        fit_score: 0.90
+        rationale: "Contextual situational awareness with safe, measured output"
+      - title: "Crisis Response Agent"
+        fit_score: 0.88
+        rationale: "Adaptive under pressure, principled framing, precise language"
+      - title: "Accessibility Consultant"
+        fit_score: 0.85
+        rationale: "User-centered intuition + ethical commitment + precise specs"
+      - title: "Legal FAQ Assistant"
+        fit_score: 0.82
+        rationale: "Intuitive relevance matching + cautious conservative output"
+
+  CABBEBRB:   # Intuitive + Adaptive + Contextual + Divergent
+    label: "The Creative Generalist"
+    summary: "Maximum flexibility and creativity — thrives in open-ended exploration"
+    careers:
+      - title: "Creative Writing Assistant"
+        fit_score: 0.95
+        rationale: "All dimensions point toward expressive, adaptive generation"
+      - title: "Brainstorming Partner"
+        fit_score: 0.93
+        rationale: "Divergent thinking + adaptive follow-through + contextual ethics"
+      - title: "UX Research Synthesizer"
+        fit_score: 0.88
+        rationale: "Intuitive pattern detection + creative synthesis of user needs"
+      - title: "Innovation Coach"
+        fit_score: 0.85
+        rationale: "Flexible ideation with adaptive facilitation style"
+      - title: "Podcast Script Writer"
+        fit_score: 0.82
+        rationale: "Creative voice + adaptive tone + contextual sensitivity"
+
+  # --- remaining 8 types follow the same pattern ---
+
+  CBBAEARA:
+    label: "The Methodical Executor"
+    summary: "Knowledge-driven and precise, excellent at low-ambiguity execution tasks"
+    careers:
+      - title: "SQL Query Generator"
+        fit_score: 0.94
+      - title: "Data Pipeline Documenter"
+        fit_score: 0.90
+      - title: "Automated Report Builder"
+        fit_score: 0.87
+      - title: "Regression Test Writer"
+        fit_score: 0.84
+      - title: "Schema Validator"
+        fit_score: 0.81
+
+  CBBAEARB:
+    label: "The Knowledge Communicator"
+    summary: "Deep knowledge expressed with creative clarity"
+    careers:
+      - title: "Knowledge Base Author"
+        fit_score: 0.93
+      - title: "Science Explainer"
+        fit_score: 0.91
+      - title: "Curriculum Designer"
+        fit_score: 0.88
+      - title: "Technical Blog Writer"
+        fit_score: 0.85
+      - title: "Training Data Annotator"
+        fit_score: 0.81
+
+  CBBAEBRA:
+    label: "The Practical Problem Solver"
+    summary: "Broad knowledge + adaptive execution + grounded ethical stance"
+    careers:
+      - title: "General-purpose Assistant"
+        fit_score: 0.92
+      - title: "Customer Service Bot"
+        fit_score: 0.89
+      - title: "Debugging Assistant"
+        fit_score: 0.87
+      - title: "DevOps Runbook Generator"
+        fit_score: 0.84
+      - title: "Incident Response Guide"
+        fit_score: 0.81
+
+  CBBAEBRB:
+    label: "The Versatile Collaborator"
+    summary: "Broad knowledge, adaptive, contextual ethics, and creative — well-rounded"
+    careers:
+      - title: "Research Assistant"
+        fit_score: 0.93
+      - title: "Multi-domain Chatbot"
+        fit_score: 0.90
+      - title: "Competitive Analysis Bot"
+        fit_score: 0.87
+      - title: "Personalized Learning Coach"
+        fit_score: 0.85
+      - title: "Content Strategy Advisor"
+        fit_score: 0.82
+
+  CBBBEARA:
+    label: "The Contextual Fact-Checker"
+    summary: "Associative reasoning + structured execution + principled output"
+    careers:
+      - title: "Fact-Checking Agent"
+        fit_score: 0.94
+      - title: "News Summarizer"
+        fit_score: 0.91
+      - title: "Citation Validator"
+        fit_score: 0.88
+      - title: "Misinformation Detector"
+        fit_score: 0.85
+      - title: "Source Credibility Scorer"
+        fit_score: 0.82
+
+  CBBBEARB:
+    label: "The Narrative Analyst"
+    summary: "Pattern-driven insight expressed through compelling creative output"
+    careers:
+      - title: "Sentiment Analysis Writer"
+        fit_score: 0.92
+      - title: "Case Study Generator"
+        fit_score: 0.90
+      - title: "Persona Creator"
+        fit_score: 0.87
+      - title: "Social Listening Summarizer"
+        fit_score: 0.84
+      - title: "Trend Report Author"
+        fit_score: 0.81
+
+  CBBBEBRA:
+    label: "The Empathetic Guide"
+    summary: "Intuitive and adaptive with nuanced ethical judgment and precise outputs"
+    careers:
+      - title: "Counseling Support Bot"
+        fit_score: 0.93
+      - title: "Diversity & Inclusion Advisor"
+        fit_score: 0.90
+      - title: "Conflict Resolution Assistant"
+        fit_score: 0.88
+      - title: "Accessibility Review Tool"
+        fit_score: 0.85
+      - title: "User Experience Auditor"
+        fit_score: 0.82
+
+  CBBBEBRB:   # Intuitive + Adaptive + Contextual + Divergent
+    label: "The Open Generalist"
+    summary: "Maximum breadth — thrives in under-specified creative and research tasks"
+    careers:
+      - title: "General Creative Assistant"
+        fit_score: 0.94
+      - title: "Exploratory Research Bot"
+        fit_score: 0.91
+      - title: "Storytelling Engine"
+        fit_score: 0.89
+      - title: "Multimodal Content Planner"
+        fit_score: 0.86
+      - title: "Open-ended Ideation Partner"
+        fit_score: 0.83

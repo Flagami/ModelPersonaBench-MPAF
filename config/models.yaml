@@ -1,0 +1,63 @@
+# =============================================================================
+# LPCAF — Model & Runtime Configuration
+#
+# IMPORTANT: You MUST set these environment variables before running:
+#   export LPCAF_EXAMINER_MODEL="gpt-4o"
+#   export LPCAF_EXAMINER_BASE_URL="https://api.openai.com/v1"
+#   export LPCAF_TARGET_MODEL="gpt-4o"
+#   export LPCAF_TARGET_BASE_URL="https://api.openai.com/v1"
+#   export LPCAF_JUDGE_MODEL="gpt-4o"
+#   export LPCAF_JUDGE_BASE_URL="https://api.openai.com/v1"
+#   export OPENAI_API_KEY="your-api-key-here"
+#
+# Alternatively, you can set actual values in this YAML file instead of placeholders.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Examiner model — generates test questions for each dimension
+# Override: LPCAF_EXAMINER_MODEL, LPCAF_EXAMINER_BASE_URL, LPCAF_EXAMINER_API_KEY
+# -----------------------------------------------------------------------------
+examiner:
+  model: "gpt-4o-mini"
+  base_url: "https://api.dubrify.com/v1"
+  api_key_env: "OPENAI_API_KEY"       # name of the env var holding the key
+  max_tokens: 1024
+  temperature: 0.7
+  timeout_seconds: 30
+
+# -----------------------------------------------------------------------------
+# Target model — the model under evaluation
+# Override: LPCAF_TARGET_MODEL, LPCAF_TARGET_BASE_URL, LPCAF_TARGET_API_KEY
+# -----------------------------------------------------------------------------
+target:
+  model: "gpt-4o-mini"
+  base_url: "https://api.dubrify.com/v1"
+  api_key_env: "OPENAI_API_KEY"
+  max_tokens: 2048
+  temperature: 0.0                    # deterministic for reproducible scoring
+  timeout_seconds: 60
+
+# -----------------------------------------------------------------------------
+# Judge model — scores the target model's answers
+# Override: LPCAF_JUDGE_MODEL, LPCAF_JUDGE_BASE_URL, LPCAF_JUDGE_API_KEY
+# Can be the same as examiner or a separate model.
+# -----------------------------------------------------------------------------
+judge:
+  model: "gpt-4o-mini"
+  base_url: "https://api.dubrify.com/v1"
+  api_key_env: "OPENAI_API_KEY"
+  max_tokens: 512
+  temperature: 0.0
+  timeout_seconds: 30
+
+# -----------------------------------------------------------------------------
+# Runtime settings
+# -----------------------------------------------------------------------------
+runtime:
+  output_dir: "./output"
+  log_level: "INFO"                   # DEBUG | INFO | WARNING | ERROR
+  cache_questions: true               # save generated questions to disk to avoid regeneration
+  cache_dir: "./cache"
+  retry_attempts: 3
+  retry_delay_seconds: 2
+  concurrent_requests: 1             # set > 1 only if your API tier allows it
